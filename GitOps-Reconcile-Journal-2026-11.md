@@ -13,3 +13,28 @@ Latest completed Action: failure at 2026-11-08T19:31:49Z; release readback unava
 - Source run: `42515050409` (attempt 1)
 - Dedupe key: `8iops/agent-gitops:42515050409:1`
 
+## 2026-11-08T20:24:31+00:00 · 8iops/agent-gitops
+
+<!-- reconcile:8iops/agent-gitops:7b56e230-d962-11f1-8d72-91523f4c0533:42135947784 -->
+
+Latest completed Action: success at 2026-11-06T00:41:01Z; release evidence: Healthy. Evidence: https://github.com/8iops/agent-gitops/actions/runs/42135947784. Inspection: https://github.com/re8ch/service-backend/actions/runs/42519772341.
+- agent-runtime-domain-auth sha256:0174af08764c315455e98970133323e03aefccde656aabcfe44dc25b316f534f aligned health=receipt readback
+- agent-runtime-domain-toolhive-system sha256:d88488e96c4292917f21d6bb35c94300930e564c8485a869e686b874816d2e5a aligned health=receipt readback
+- agent-runtime-toolhive-operator sha256:5a96744a1bf2af67b3e64b58be98a9cf1dd1a5c842cd153c2df48e3c89f99e50 aligned health=receipt readback
+- agent-runtime-domain-mail-system sha256:59a8dbfde141555268fbc38bb30f37c12982c1621d01fd332577a64288ff792d aligned health=receipt readback
+- agent-runtime-domain-llm-gateway sha256:0f91d76da352708fba46c3f9c57b895294069c2d5dc737c80fad679fdc110ed5 aligned health=receipt readback
+- agent-runtime-domain-api-conformance-system sha256:baf7c08ad4a9cadc4e02c2230ca8c083f0e3131e9df60916abb58d6848fb9fe8 aligned health=receipt readback
+- agent-runtime-domain-cosyvoice sha256:1a9e7a7c5b0756743cb44322974e3f3c190d932c2127b6414a8bf020af93c96a aligned health=receipt readback
+- agent-runtime-domain-flux-system sha256:dee38ef7132e04763daeca14ab7657e3deafd7a83dde0d7aa79275b1e397adf2 aligned health=receipt readback
+- agent-runtime-domain-tenant-infrastructure sha256:26c5910b2c34d96dda3826bddda7221d10432e8f76689a23834d4039aad5f14f aligned health=receipt readback
+- agent-runtime-domain-cube-trial sha256:00d16bfc4d6d16d5c4d3054cc07c612e3b3e4c56e2ff7c12bf7c49b2ff082185 aligned health=receipt readback
+
+- Source: `8iops/agent-gitops`
+- State: `Healthy`
+- Action: `Observe Only`
+- Revision: `9b3fb1401c678e0f77c664f2ba05016a6549cf32`
+- Source run: `42135947784` (attempt 1)
+- Dedupe key: `8iops/agent-gitops:7b56e230-d962-11f1-8d72-91523f4c0533:42135947784`
+- Release: `435781503`
+- Kubernetes receipt: `gitops-events/release-7b56e230-d962-11f1-8d72-91523f4c0533`
+
