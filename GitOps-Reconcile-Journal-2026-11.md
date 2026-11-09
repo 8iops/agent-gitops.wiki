@@ -38,3 +38,16 @@ Latest completed Action: success at 2026-11-06T00:41:01Z; release evidence: Heal
 - Release: `435781503`
 - Kubernetes receipt: `gitops-events/release-7b56e230-d962-11f1-8d72-91523f4c0533`
 
+## 2026-11-09T21:03:18+00:00 · 8iops/agent-gitops
+
+<!-- reconcile:8iops/agent-gitops:42620674284:1 -->
+
+Latest completed Action: failure at 2026-11-09T12:53:39Z; release readback unavailable. Evidence: https://github.com/8iops/agent-gitops/actions/runs/42620674284. Inspection: https://github.com/re8ch/service-backend/actions/runs/42698643164.
+
+- Source: `8iops/agent-gitops`
+- State: `Failed`
+- Action: `Observe Only`
+- Revision: `34744be1561bf4fb2c58c2291833bb0b61778ce0`
+- Source run: `42620674284` (attempt 1)
+- Dedupe key: `8iops/agent-gitops:42620674284:1`
+
