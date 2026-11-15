@@ -142,3 +142,26 @@ Latest completed Action: failure at 2026-11-14T23:37:44Z; release readback unava
 - Source run: `43653024423` (attempt 1)
 - Dedupe key: `8iops/agent-gitops:43653024423:1`
 
+## 2026-11-15T17:28:55+00:00 · 8iops/agent-gitops
+
+<!-- reconcile:8iops/agent-gitops:43711377899:1 -->
+
+Latest completed Action: failure at 2026-11-15T12:35:01Z; release evidence: Failed. Evidence: https://github.com/8iops/agent-gitops/actions/runs/43711377899. Inspection: https://github.com/re8ch/service-backend/actions/runs/43741215068.
+- agent-runtime-domain-api-conformance-system sha256:baf7c08ad4a9cadc4e02c2230ca8c083f0e3131e9df60916abb58d6848fb9fe8 applied health=healthy
+- agent-runtime-domain-auth sha256:0174af08764c315455e98970133323e03aefccde656aabcfe44dc25b316f534f applied health=healthy
+- agent-runtime-domain-tenant-infrastructure sha256:45894aac6196ba8a513732ae5200799c0500b464ff1c2fce1ea0ee9ad25dab22 applied health=healthy
+- agent-runtime-domain-flux-system sha256:dee38ef7132e04763daeca14ab7657e3deafd7a83dde0d7aa79275b1e397adf2 applied health=healthy
+- agent-runtime-domain-cosyvoice sha256:1a9e7a7c5b0756743cb44322974e3f3c190d932c2127b6414a8bf020af93c96a applied health=healthy
+- agent-runtime-domain-llm-gateway sha256:50b9b96fb02b54add6d5af824af53284747c078bdd0a143245c187a18aa688ad applied health=healthy
+- agent-runtime-domain-mail-system sha256:59a8dbfde141555268fbc38bb30f37c12982c1621d01fd332577a64288ff792d failed health=unhealthy
+- agent-runtime-domain-toolhive-system sha256:d88488e96c4292917f21d6bb35c94300930e564c8485a869e686b874816d2e5a applied health=healthy
+- agent-runtime-exact-tenant-api-manager sha256:d95b4442c2ac86e4f364a6b0ecae471fdfb44e53313aa06e378351604b31429b applied health=healthy
+- agent-runtime-toolhive-operator sha256:f4e787623d600b580f5ca5de001b4eba9b2d3e4146eb07f5cca5f6d7a5a0aa0e applied health=healthy
+
+- Source: `8iops/agent-gitops`
+- State: `Failed`
+- Action: `Reconcile`
+- Revision: `9df61943d9ed7053defdac13341dab629b171e0f`
+- Source run: `43711377899` (attempt 1)
+- Dedupe key: `8iops/agent-gitops:43711377899:1`
+
