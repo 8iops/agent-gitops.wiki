@@ -1,7 +1,10 @@
 # agent-gitops GitOps Wiki
 
-This Wiki stores repository-specific GitOps reconcile journals and operational context.
+This Wiki stores curated Agent GitOps runtime context.
 
-- Routine successful reconciles are recorded in monthly journal pages.
-- Failures are tracked as Issues and surfaced in the operations Project.
-- Git and Kubernetes remain the desired-state and runtime authorities.
+- [[Observability]] explains evidence routing and links monthly journals.
+- [Runtime evidence and operational narrative routing](https://github.com/8iops/agent-gitops/discussions/209)
+  carries changing investigation context.
+- Issues connect actionable outcomes to the relevant requirement Project.
+- Git contains reviewed desired state; Kubernetes and observability systems
+  provide runtime evidence.
