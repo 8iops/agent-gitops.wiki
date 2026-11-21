@@ -236,3 +236,16 @@ Latest completed Action: failure at 2026-11-20T12:56:51Z; release readback unava
 - Source run: `44739611178` (attempt 1)
 - Dedupe key: `8iops/agent-gitops:44739611178:1`
 
+## 2026-11-21T18:18:30+00:00 · 8iops/agent-gitops
+
+<!-- reconcile:8iops/agent-gitops:44905012216:1 -->
+
+Latest completed Action: failure at 2026-11-21T12:43:24Z; release readback unavailable. Evidence: https://github.com/8iops/agent-gitops/actions/runs/44905012216. Inspection: https://github.com/re8ch/service-backend/actions/runs/44934692400.
+
+- Source: `8iops/agent-gitops`
+- State: `Failed`
+- Action: `Observe Only`
+- Revision: `d2451ec10bd1c861dbd94cb810a61b301538abe6`
+- Source run: `44905012216` (attempt 1)
+- Dedupe key: `8iops/agent-gitops:44905012216:1`
+
