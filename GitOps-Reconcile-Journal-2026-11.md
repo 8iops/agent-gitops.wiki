@@ -305,3 +305,18 @@ Latest completed Action: success at 2026-11-25T14:26:56Z; release evidence: Heal
 - Source run: `45633459043` (attempt 1)
 - Dedupe key: `8iops/agent-gitops:45633459043:1`
 
+## 2026-11-26T20:20:05+00:00 · 8iops/agent-gitops
+
+<!-- reconcile:8iops/agent-gitops:45833692041:1 -->
+
+Latest completed Action: success at 2026-11-26T13:57:54Z; release evidence: Healthy. Evidence: https://github.com/8iops/agent-gitops/actions/runs/45833692041. Inspection: https://github.com/re8ch/service-backend/actions/runs/45890127520.
+- agent-runtime-exact-tenant-api-manager sha256:f25a05bf6fb65047b77c2bb41c68cf282e26e2e81c4429598b0f3313019af586 applied health=healthy
+- agent-runtime-toolhive-operator sha256:f4e787623d600b580f5ca5de001b4eba9b2d3e4146eb07f5cca5f6d7a5a0aa0e applied health=healthy
+
+- Source: `8iops/agent-gitops`
+- State: `Healthy`
+- Action: `Reconcile`
+- Revision: `268446f524d649987ea555e860bcdc6e83e0143d`
+- Source run: `45833692041` (attempt 1)
+- Dedupe key: `8iops/agent-gitops:45833692041:1`
+
