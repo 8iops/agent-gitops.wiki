@@ -225,3 +225,17 @@ Latest completed Action: failure at 2026-12-05T13:25:40Z; release evidence: Fail
 - Source run: `47524699656` (attempt 1)
 - Dedupe key: `8iops/agent-gitops:47524699656:1`
 
+## 2026-12-06T21:57:30+00:00 · 8iops/agent-gitops
+
+<!-- reconcile:8iops/agent-gitops:47655522047:1 -->
+
+Latest completed Action: failure at 2026-12-06T13:35:07Z; release evidence: Failed. Evidence: https://github.com/8iops/agent-gitops/actions/runs/47655522047. Inspection: https://github.com/re8ch/service-backend/actions/runs/47691977269.
+- agent-runtime-toolhive-operator sha256:f4e787623d600b580f5ca5de001b4eba9b2d3e4146eb07f5cca5f6d7a5a0aa0e applied health=healthy
+
+- Source: `8iops/agent-gitops`
+- State: `Failed`
+- Action: `Reconcile`
+- Revision: `d4b97b3175d2cab63595166e4ff4248c3bfa66eb`
+- Source run: `47655522047` (attempt 1)
+- Dedupe key: `8iops/agent-gitops:47655522047:1`
+
