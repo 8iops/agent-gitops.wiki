@@ -381,3 +381,19 @@ Latest completed Action: failure at 2026-12-07T09:56:56Z; release evidence: Fail
 - Release: `471863460`
 - Kubernetes receipt: `gitops-events/release-c5c069e2-f201-11f1-8c59-2975926116d2`
 
+## 2026-12-07T10:00:22+00:00 · 8iops/agent-gitops
+
+<!-- reconcile:8iops/agent-gitops:80d3fdbe-f1e1-11f1-8259-4669309fd074:47795211449 -->
+
+Latest completed Action: failure at 2026-12-07T10:00:13Z; release evidence: Failed. Evidence: https://github.com/8iops/agent-gitops/actions/runs/47795211449. Inspection: https://github.com/re8ch/service-backend/actions/runs/47794577124.
+- agent-runtime-toolhive-operator sha256:f4e787623d600b580f5ca5de001b4eba9b2d3e4146eb07f5cca5f6d7a5a0aa0e aligned health=healthy
+
+- Source: `8iops/agent-gitops`
+- State: `Failed`
+- Action: `Observe Only`
+- Revision: `baf1f5175df5e53f2694e5d188cc2110f62cfb1c`
+- Source run: `47795211449` (attempt 1)
+- Dedupe key: `8iops/agent-gitops:80d3fdbe-f1e1-11f1-8259-4669309fd074:47795211449`
+- Release: `471715745`
+- Kubernetes receipt: `gitops-events/release-80d3fdbe-f1e1-11f1-8259-4669309fd074`
+
