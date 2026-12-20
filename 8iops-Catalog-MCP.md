@@ -43,5 +43,5 @@ Re8ch 保留模型网关、沙箱和网络。8iops 发布自己的服务。Re8ch
 两次 tools/call 均 isError=false。15:16 的两条订阅前探测、失败、拒绝均排除。余额为零仍可调用。应计 2 Credit，快照时 billing.usage_events 对应 0 条，实际扣款 0。
 
 - [供应方筛选 #490](https://github.com/biziops/identity-gitops/pull/490)与[客户投递 #5519](https://github.com/re8ch/service-backend/issues/5519)、[实现 #5520](https://github.com/re8ch/service-backend/pull/5520)负责限定两条事件。先按固定事件标识只读查重，再核对两条入账回执。收到请求不代表已结算。
-- [结算 #498](https://github.com/biziops/identity-gitops/issues/498)及[草稿 #499](https://github.com/biziops/identity-gitops/pull/499)跟踪付款认证、受限执行与对账。隔离测试使用账本夹具。勿启动全局结算。完成标准为组织付款记录与两笔各 1 Credit 的账本流水逐笔对应，重放不新增扣款。
+- [结算 #498](https://github.com/biziops/identity-gitops/issues/498)及[草稿 #499](https://github.com/biziops/identity-gitops/pull/499)跟踪付款认证、受限执行与对账。修订 cd02abf 在隔离 PostgreSQL 18 使用真实 GnuCash 写账函数验证一笔转入、两笔结算和失败回滚。生产执行默认关闭，转账分类、付款授权核验与受限写入仍待落实。勿启动全局结算。完成标准为组织付款记录与两笔各 1 Credit 的账本流水逐笔对应，重放不新增扣款。
 - 一次性投递不能证明持续计费正常。另查 observability-ai/birfucate-metering 的存储容量、积压及 8i 用量映射。后续结果更新到对应跟踪单和上方 Discussion。
