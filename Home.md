@@ -10,3 +10,5 @@ This Wiki stores curated Agent GitOps runtime context.
   provide runtime evidence.
 
 - [8iops Catalog 与公网工具验收、故障定位和计费续办](https://github.com/8iops/agent-gitops/wiki/8iops-Catalog-MCP)
+
+- [[Catalog OpenAPI 服务发布与调用|Catalog-OpenAPI]]
